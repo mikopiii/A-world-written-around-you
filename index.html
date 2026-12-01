@@ -122,6 +122,89 @@ body {
     }
 }
 
+/* STAR ANIMATIONS */
+
+.star {
+    position: fixed;
+    width: clamp(18px, 3vw, 34px);
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 0;
+    animation: starFloat 5s ease-in-out infinite;
+}
+
+.star-1 {
+    top: 12%;
+    left: 12%;
+    animation-duration: 5.5s;
+    animation-delay: -1s;
+}
+
+.star-2 {
+    top: 22%;
+    right: 15%;
+    animation-duration: 6s;
+    animation-delay: -3s;
+}
+
+.star-3 {
+    top: 68%;
+    left: 10%;
+    animation-duration: 5s;
+    animation-delay: -2s;
+}
+
+.star-4 {
+    top: 78%;
+    right: 12%;
+    animation-duration: 6.5s;
+    animation-delay: -4s;
+}
+
+.star-5 {
+    top: 38%;
+    left: 5%;
+    animation-duration: 5.8s;
+    animation-delay: -2.5s;
+}
+
+.star-6 {
+    top: 45%;
+    right: 6%;
+    animation-duration: 6.2s;
+    animation-delay: -1.5s;
+}
+
+.star-7 {
+    top: 8%;
+    right: 38%;
+    animation-duration: 5.2s;
+    animation-delay: -3.5s;
+}
+
+.star-8 {
+    top: 88%;
+    left: 42%;
+    animation-duration: 6.8s;
+    animation-delay: -2s;
+}
+
+@keyframes starFloat {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    25% {
+        transform: translate(14px, -8px);
+    }
+    50% {
+        transform: translate(0, -14px);
+    }
+    75% {
+        transform: translate(-14px, -6px);
+    }
+}
+
 /* GAME TITLE TYPEWRITER EFFECT */
 
 h1 {
@@ -445,6 +528,15 @@ h1 {
 
     </div>
 
+    <img src="star1.png" class="star star-1" alt="">
+    <img src="star2.png" class="star star-2" alt="">
+    <img src="star1.png" class="star star-3" alt="">
+    <img src="star2.png" class="star star-4" alt="">
+    <img src="star1.png" class="star star-5" alt="">
+    <img src="star2.png" class="star star-6" alt="">
+    <img src="star1.png" class="star star-7" alt="">
+    <img src="star2.png" class="star star-8" alt="">
+
     <h1>
         <span id="gameTitle"></span><span class="cursor">|</span>
     </h1>
@@ -465,13 +557,13 @@ h1 {
 
         <button class="chapter-box" data-chapter="1" data-transition-title="First Meet">Chapter 1</button>
         <button class="chapter-box" data-chapter="2" data-transition-title="Little Updates">Chapter 2</button>
-        <button class="chapter-box" data-chapter="3" data-transition-title="A bit closer">Chapter 3</button>
+        <button class="chapter-box" data-chapter="3" data-transition-title="A Bit Closer">Chapter 3</button>
         <button class="chapter-box" data-chapter="4" data-transition-title="Subtle Signs">Chapter 4</button>
 
-        <button class="chapter-box" data-chapter="5" data-transition-title="Slowly but surely">Chapter 5</button>
-        <button class="chapter-box" data-chapter="6" data-transition-title="Chapter 6">Chapter 6</button>
-        <button class="chapter-box" data-chapter="7" data-transition-title="Chapter 7">Chapter 7</button>
-        <button class="chapter-box" data-chapter="8" data-transition-title="Chapter 8">Chapter 8</button>
+        <button class="chapter-box" data-chapter="5" data-transition-title="Slowly But Surely">Chapter 5</button>
+        <button class="chapter-box" data-chapter="6" data-transition-title="Our Hearts Aligned">Chapter 6</button>
+        <button class="chapter-box" data-chapter="7" data-transition-title="A Soothing Presence">Chapter 7</button>
+        <button class="chapter-box" data-chapter="8" data-transition-title="Preparation">Chapter 8</button>
 
         <button class="chapter-box" data-chapter="9" data-transition-title="Chapter 9">Chapter 9</button>
         <button class="chapter-box" data-chapter="10" data-transition-title="Chapter 10">Chapter 10</button>
@@ -577,7 +669,7 @@ I knew this was my opportunity to learn more about you.
 <div id="chapter5Content" class="chapter-content">
     <button class="chapter-back-button chapterBackButton">Back</button>
     <div class="chapter-text" data-chapter-text>
-        Throughout the entire month of October, we spent so much time bonding and talking, sharing conversations that brought warmth and comfort to our hearts.
+        Throughout the month of October, we spent so much time bonding and talking, sharing conversations that brought warmth and comfort to our hearts.
 As we continued growing more comfortable with each other, we slowly became more aware of how special we had become in one another's eyes.
 We were no longer just friends, nor were we simply best friends. 
 We had grown into something much closer, something that made my heart flutter every time I heard your soothing voice.
@@ -594,7 +686,13 @@ Oh, how much I adored simply having you in my life.
 <div id="chapter6Content" class="chapter-content">
     <button class="chapter-back-button chapterBackButton">Back</button>
     <div class="chapter-text" data-chapter-text>
-        <!-- WRITE CHAPTER 6 CONTENT HERE -->
+        Towards the end of October, we began making our intentions known to each other, even if only through subtle gestures and unspoken words.
+How we wished to interact, how we longed to grow closer, and how we wanted to treat one another without second-guessing our feelings.
+Somewhere along the way, we both understood that our hearts were on the same page, leaving no room for uncertainty or mixed signals.
+
+I was in complete bliss, knowing that I was being given the chance to discover more of you, little by little, and understand you on a much deeper level.
+I found myself thinking endlessly about how I could treat you right, how I could care for you in ways you deserved, and how I could make you feel cherished.
+I want you to feel seen in ways you've never experienced, cared for in ways you can always count on, and needed in ways that remind you just how much you mean to me.
     </div>
     <button class="chapter-navigation-button chapter-previous-button">← Previous</button>
     <button class="chapter-navigation-button chapter-next-button">Next →</button>
@@ -604,7 +702,14 @@ Oh, how much I adored simply having you in my life.
 <div id="chapter7Content" class="chapter-content">
     <button class="chapter-back-button chapterBackButton">Back</button>
     <div class="chapter-text" data-chapter-text>
-        <!-- WRITE CHAPTER 7 CONTENT HERE -->
+        November came by rather quickly, especially with how occupied we had become with our academic responsibilities.
+Even during the most demanding and stressful moments of my school life, you never failed to bring a smile to my face.
+Whenever I shared my frustrations about the overwhelming tasks and responsibilities I had to deal with, you were always there, ready to offer your help and provide a shoulder for me to lean on.
+
+Despite everything you had going on in your own life, you never once failed to show kindness and care.
+What a wonderful soul you have, I often found myself thinking, and how fortunate I am to have someone like you so close to me.
+At the end of every exhausting day, you were always there, waiting for me with a smile and looking forward to spending time together.
+You made it your way of helping me unwind, taking my mind off stressful matters, and offering a comforting voice that continuously encouraged me.
     </div>
     <button class="chapter-navigation-button chapter-previous-button">← Previous</button>
     <button class="chapter-navigation-button chapter-next-button">Next →</button>
@@ -614,7 +719,15 @@ Oh, how much I adored simply having you in my life.
 <div id="chapter8Content" class="chapter-content">
     <button class="chapter-back-button chapterBackButton">Back</button>
     <div class="chapter-text" data-chapter-text>
-        <!-- WRITE CHAPTER 8 CONTENT HERE -->
+        During the final weeks of November, we began making plans to finally meet each other in person.
+We imagined what it would be like to see and embrace one another, experiencing each other's presence beyond just a screen.
+Oh, how I longed for your touch and wished to see your beautiful smile right before my eyes.
+I yearned for the warmth of your physical presence, wanting nothing more than to finally be close to you.
+
+But as the excitement grew, so did the nervousness. We both began wondering how we would look in each other's eyes when that moment finally arrived.
+I found myself taking extra care of my appearance, paying attention to the tiniest details I would have normally overlooked.
+Even when you reassured me that none of it mattered to you, I still wanted to give you the best version of myself, someone you could be happy to see standing before you.
+Oh, what a nerve-racking yet wonderful feeling it was. I never imagined that a moment I had only dreamed of would eventually become something I could look forward to experiencing.
     </div>
     <button class="chapter-navigation-button chapter-previous-button">← Previous</button>
     <button class="chapter-navigation-button chapter-next-button">Next →</button>
